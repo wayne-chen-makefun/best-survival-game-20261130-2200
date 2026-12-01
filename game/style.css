@@ -1,0 +1,60 @@
+/* Pinehollow page chrome: a dark frame around the canvas, nothing more.
+   The game itself is drawn on the canvas; this file only lays out the page. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101c10;
+  color: #eef4e4;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#wrap {
+  width: 1280px;
+  max-width: 100vw;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  background: #3d6b35;
+  border: 2px solid #243d22;
+  border-radius: 6px;
+}
+
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #ffd23d;
+  border-radius: 6px;
+  background: #2e4d1e;
+  color: #ffd23d;
+  font: bold 16px system-ui, sans-serif;
+  padding: 9px 22px;
+}
+
+button:hover { background: #3d6328; }
+
+#muteBtn {
+  border-color: #6f7f66;
+  background: #1d2b1a;
+  color: #c8d4bd;
+}
+
+#hint {
+  margin-left: auto;
+  font-size: 13px;
+  color: #a9bda0;
+}
